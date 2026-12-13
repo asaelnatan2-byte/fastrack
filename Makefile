@@ -51,3 +51,8 @@ test: $(B)/test_format $(B)/test_usb
 
 clean:
 	rm -rf $(B)
+
+
+
+
+
